@@ -7,7 +7,7 @@ Learn concepts and practice computing multiple integrals, line integrals, and su
 <a id="H_053613DF"></a>
 
 
-[![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/181588-multivariable-integrals) or [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=README.mlx)
+[![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/181588-multivariable-integrals) or [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=README.m)
 
 [![MATLAB Versions Tested](https://img.shields.io/endpoint?url=https://mathworks-teaching-resources.github.io/Multivariable-Integrals/TestedWith.json)](https://MathWorks-Teaching-Resources.github.io/Multivariable-Integrals)
 
@@ -39,13 +39,15 @@ This module assumes knowledge of single variable calculus and vectors, including
 
 | **Courseware Module** <br>  | **Sample content** <br>  | **Available on:** <br>   |
 | :-- | :-- | :-- |
-| [**Vector Arithmetic**](https://www.mathworks.com/matlabcentral/fileexchange/94555-vector-arithmetic) <br>  | <img src="Images/VectorArithmeticIcon.png" width="171" alt="VectorArithmeticIcon.png"> <br>  | [<img src="Images/OpenInFX.png" width="91" alt="OpenInFX.png">](https://www.mathworks.com/matlabcentral/fileexchange/94555-vector-arithmetic)  <br> [<img src="Images/OpenInMO.png" width="136" alt="OpenInMO.png">](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Vector-Arithmetic&project=VectorArithmetic.prj&file=README.mlx) <br> [GitHub](https://github.com/MathWorks-Teaching-Resources/Vector-Arithmetic)  <br>   |
+| [**Vector Arithmetic**](https://www.mathworks.com/matlabcentral/fileexchange/94555-vector-arithmetic) <br>  | <img src="Images/VectorArithmeticIcon.png" width="171" alt="VectorArithmeticIcon.png"> <br>  | [<img src="Images/OpenInFX.png" width="91" alt="OpenInFX.png">](https://www.mathworks.com/matlabcentral/fileexchange/94555-vector-arithmetic)  <br> [<img src="Images/OpenInMO.png" width="136" alt="OpenInMO.png">](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Vector-Arithmetic&project=VectorArithmetic.prj&file=README.m) <br> [GitHub](https://github.com/MathWorks-Teaching-Resources/Vector-Arithmetic)  <br>   |
 | [**Multivariable: Space and Functions**](https://www.mathworks.com/matlabcentral/fileexchange/180356-multivariable-space-and-functions) <br>  | <img src="Images/MultivariableFunctionsIcon.png" width="159" alt="MultivariableFunctionsIcon.png"> <br>  | [<img src="Images/OpenInFX.png" width="91" alt="OpenInFX.png">](https://www.mathworks.com/matlabcentral/fileexchange/180356-multivariable-space-and-functions) <br> [<img src="Images/OpenInMO.png" width="136" alt="OpenInMO.png">](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Space-and-Functions&project=Space.prj&file=README.mlx) <br> [GitHub](https://github.com/MathWorks-Teaching-Resources/Multivariable-Space-and-Functions) <br>   |
-| [**Calculus: Integrals**](https://www.mathworks.com/matlabcentral/fileexchange/105740-calculus-integrals) <br>  | <img src="Images/IntegralsIcon.png" width="171" alt="IntegralsIcon.png"> <br>  | [<img src="Images/OpenInFX.png" width="91" alt="OpenInFX.png">](https://www.mathworks.com/matlabcentral/fileexchange/105740-calculus-integrals) <br> [<img src="Images/OpenInMO.png" width="136" alt="OpenInMO.png">](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Calculus-Integrals&project=Integrals.prj&file=README.mlx)  <br> [GitHub](https://github.com/MathWorks-Teaching-Resources/Calculus-Integrals)  <br>   |
+| [**Calculus: Integrals**](https://www.mathworks.com/matlabcentral/fileexchange/105740-calculus-integrals) <br>  | <img src="Images/IntegralsIcon.png" width="171" alt="IntegralsIcon.png"> <br>  | [<img src="Images/OpenInFX.png" width="91" alt="OpenInFX.png">](https://www.mathworks.com/matlabcentral/fileexchange/105740-calculus-integrals) <br> [<img src="Images/OpenInMO.png" width="136" alt="OpenInMO.png">](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Calculus-Integrals&project=Integrals.prj&file=README.m)  <br> [GitHub](https://github.com/MathWorks-Teaching-Resources/Calculus-Integrals)  <br>   |
 
 <a id="H_330E72C3"></a>
 
 ## Getting Started
+
+For MATLAB R2024b or older, download the [legacy MLX version](https://github.com/MathWorks-Teaching-Resources/Multivariable-Integrals/releases/tag/mlx).
 
 ### Accessing the Module
 
@@ -70,20 +72,20 @@ MATLAB® and Symbolic Math Toolbox™ are used throughout, and Statistics and Ma
 # Scripts
 <a id="TMP_8f50"></a>
 
-## [MultipleIntegrals](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=Scripts/MultipleIntegrals.mlx)
+## [MultipleIntegrals.m](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=Scripts/MultipleIntegrals.m)
 ||||
 | :-- | :-- | :-- |
 | <img src="Images/SlicePumpkin.png" width="171" alt="SlicePumpkin.png"> <br>  | **In this script, students will...** <br> $\bullet$ Compute and visualize double and triple integrals <br> $\bullet$ Use change of variables to simplify and evaluate multiple integrals <br>  | **Academic disciplines** <br> $\bullet$ Mathematics <br>   |
 
 <a id="TMP_0d43"></a>
 
-## [MultipleIntegralsApplications](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=Scripts/MultipleIntegralsApplications.mlx)
+## [MultipleIntegralsApplications.m](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=Scripts/MultipleIntegralsApplications.m)
 ||||
 | :-- | :-- | :-- |
 | <img src="Images/TiltedPrism.png" width="171" alt="TiltedPrism.png"> <br>  | **In this script, students will...** <br> $\bullet$ Identify appropriate coordinate systems to describe scenarios <br> $\bullet$ Apply double and triple integrals to solving problems <br>  | **Academic disciplines** <br> $\bullet$ Physics <br> $\bullet$ Wireless communications <br> $\bullet$ Mechanical Engineering <br> $\bullet$ Electrical Engineering <br>   |
 |  |  |   |
 
-## [**LineIntegrals**](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=Scripts/LineIntegrals.mlx) 
+## [**LineIntegrals.m**](https://matlab.mathworks.com/open/github/v1?repo=MathWorks-Teaching-Resources/Multivariable-Integrals&project=Integrals.prj&file=Scripts/LineIntegrals.m) 
 ||||
 | :-- | :-- | :-- |
 | <img src="Images/LineIntegral.png" width="171" alt="LineIntegral.png"> <br>  | **In this script, students will...** <br> $\bullet$ Compute line integrals given a path and vector field <br> $\bullet$ Identify conservative vector fields and use this to compute line integrals <br> $\bullet$ Apply Green's Theorem to compute area <br>  | **Academic disciplines** <br> $\bullet$ Electrical Engineering <br> $\bullet$ Physics <br> $\bullet$ Mathematics <br>   |
@@ -117,4 +119,4 @@ Or feel free to explore our other [modular courseware content](https://www.mathw
 
 Looking for more? Find an issue? Have a suggestion? Please contact the [MathWorks Educator Content Development Team](mailto:%20onlineteaching@mathworks.com). If you want to contribute directly to this project, you can find information about how to do so in the [CONTRIBUTING.md](https://github.com/MathWorks-Teaching-Resources/Multivariable-Integrals/blob/release/CONTRIBUTING.md) page on GitHub.
 
-*©* Copyright 2025 The MathWorks, Inc
+*©* Copyright 2025-2026 The MathWorks, Inc

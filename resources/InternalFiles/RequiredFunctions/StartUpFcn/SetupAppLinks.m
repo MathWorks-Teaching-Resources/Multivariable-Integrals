@@ -10,6 +10,10 @@ save(fullfile(proj.RootFolder,"Utilities","SurveyLinks.mat"),"FacultyFormLink","
 
 clear SwayLink StudentFormLink FacultyFormLink
 
+%%
+%[text] ## Help us Improve
+%[text] [Share your feedback](<matlab: ShareFeedback>) to help us improve this module.
+
 %[appendix]
 %---
 %[metadata:view]

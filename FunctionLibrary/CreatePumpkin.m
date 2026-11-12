@@ -1,4 +1,4 @@
-%[text] Original pumpkin code from Eric Ludlam, [Gourds to Graphics: The MATLAB Pumpkin](http://blogs.mathworks.com/graphics-and-apps/2023/10/31/gourds-to-graphics-the-matlab-pumpkin/blogs.mathworks.com/graphics-and-apps/2023/10/31/gourds-to-graphics-the-matlab-pumpkin/)
+%[text] Original pumpkin code from Eric Ludlam, [Gourds to Graphics: The MATLAB Pumpkin](https://blogs.mathworks.com/graphics-and-apps/2023/10/31/gourds-to-graphics-the-matlab-pumpkin/)
 function [Cavity,Punkin,StemData,Cpunkin] = CreatePumpkin()
 
 % Draw seed cavity
