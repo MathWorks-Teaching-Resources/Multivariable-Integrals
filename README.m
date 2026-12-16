@@ -1,9 +1,9 @@
 %[text] %[text:anchor:T_DEF03274] # Multivariable Calculus: Integrals
-%[text] Learn concepts and practice computing multiple integrals, line integrals, and surface integrals.
+%[text] Learn concepts and practice computing multiple integrals and line integrals.
 %[text] %[text:anchor:H_053613DF] ## Information
 %[text] This curriculum module contains interactive [MATLAB® live scripts](https://www.mathworks.com/products/matlab/live-editor.html) that teach and apply standard concepts in integral multivariable calculus.
 %[text] %[text:anchor:H_F00D98E4] ### Background
-%[text] You can use these live scripts as demonstrations in lectures, class activities, or interactive assignments outside class. The first script released in this collection is It also includes examples of computing work and area. 
+%[text] You can use these live scripts as demonstrations in lectures, class activities, or interactive assignments outside class. 
 %[text] The instructions inside the live scripts will guide you through the exercises and activities. Get started with each live script by running it one section at a time. To stop running the script or a section midway (for example, when an animation is in progress), use the ![Stop icon](text:image:2b31) Stop button in the **RUN** section of the **Live Editor** tab in the MATLAB Toolstrip.
 %[text] 
 %[text] ### Contact Us

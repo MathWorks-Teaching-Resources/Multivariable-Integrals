@@ -2,7 +2,7 @@
 
 # <span style="color:rgb(213,80,0)">Multivariable Calculus: Integrals</span>
 
-Learn concepts and practice computing multiple integrals, line integrals, and surface integrals.
+Learn concepts and practice computing multiple integrals and line integrals.
 
 <a id="H_053613DF"></a>
 
@@ -25,7 +25,7 @@ This curriculum module contains interactive [MATLAB® live scripts](https://www.
 
 ## Background
 
-You can use these live scripts as demonstrations in lectures, class activities, or interactive assignments outside class. The first script released in this collection is It also includes examples of computing work and area. 
+You can use these live scripts as demonstrations in lectures, class activities, or interactive assignments outside class.
 
 The instructions inside the live scripts will guide you through the exercises and activities. Get started with each live script by running it one section at a time. To stop running the script or a section midway (for example, when an animation is in progress), use the <img src="Images/EndIcon.png" width="19" alt="EndIcon.png"> Stop button in the **RUN** section of the **Live Editor** tab in the MATLAB Toolstrip.
 
